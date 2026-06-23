@@ -1,0 +1,1 @@
+let life = 3 
